@@ -1,0 +1,42 @@
+{
+  "Dependents": [
+    0.0,
+    5.0
+  ],
+  "Annual_Income": [
+    200000.0,
+    9900000.0
+  ],
+  "Loan_Amount": [
+    300000.0,
+    39500000.0
+  ],
+  "Loan_Term_Years": [
+    2.0,
+    20.0
+  ],
+  "Credit_Score": [
+    300.0,
+    900.0
+  ],
+  "Residential_Assets": [
+    0.0,
+    29100000.0
+  ],
+  "Commercial_Assets": [
+    0.0,
+    19400000.0
+  ],
+  "Luxury_Assets": [
+    0.0,
+    39200000.0
+  ],
+  "Bank_Assets": [
+    0.0,
+    14700000.0
+  ],
+  "Total_Assets": [
+    500000.0,
+    90700000.0
+  ]
+}
